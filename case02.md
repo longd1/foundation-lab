@@ -2,8 +2,11 @@
 
 ## Tình huống
 1/1/2027, cố tình đăng nhập sai vào server ubuntu qua dịch vụ ssh với: 
+
   -lần 1 là nhập sai mật khẩu
+  
   -lần 2 là nhập sai tên người dùng 
+  
   -lần 3 là nhập đúng cả tên và mật khẩu
 
 ## Lệnh được sử dụng
