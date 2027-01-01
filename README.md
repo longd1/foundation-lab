@@ -9,4 +9,4 @@ Lab cá nhân để thực hành mạng, Linux, Windows và phân tích log.
 ## Cases
 | # | Nội dung | Trạng thái |
 |---|---|---|
-| 01 | [Theo dõi việc dùng sudo](cases/case-01-sudo/case01) | Hoàn thành |
+| 01 | [Theo dõi việc dùng sudo](case01) | Hoàn thành |
