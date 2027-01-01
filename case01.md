@@ -12,6 +12,7 @@ Lệnh hiển thị 20 dòng log gần nhất của `sudo`.
 ## Dòng thời gian
 
 
+```
 Dec 30 23:22:38 kali sudo[13543]: gkr-pam: unable to locate daemon control file
 Dec 30 23:22:38 kali sudo[13543]: gkr-pam: stashed password to try later in open session
 Dec 30 23:22:38 kali sudo[13543]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
@@ -28,6 +29,7 @@ Dec 30 23:33:32 kali sudo[18939]: pam_unix(sudo:session): session opened for use
 Dec 30 23:33:32 kali sudo[18939]: pam_unix(sudo:session): session closed for user root
 Dec 30 23:33:46 kali sudo[19060]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/journalctl -t sudo -n 20 --no-pager
 Dec 30 23:33:46 kali sudo[19060]: pam_unix(sudo:session): session opened for user root(uid=0) by kali(uid=1000)
+```
 
 
 ## Kết luận
