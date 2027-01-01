@@ -1,7 +1,7 @@
 # Case 01: Theo dõi việc dùng sudo trên Kali
 
 ## Tình huống
-Ngày 30/12/2026, tôi chạy một số lệnh bằng `sudo` trên máy Kali
+Ngày 30/12/2026, chạy một số lệnh bằng `sudo` trên máy Kali
 trong lab, có một lần nhập sai mật khẩu, rồi đọc log để tìm dấu vết.
 
 ## Lệnh dùng để xem log
@@ -34,7 +34,7 @@ Dec 30 23:33:46 kali sudo[19060]: pam_unix(sudo:session): session opened for use
 
 ## Kết luận
 - User `kali` đã dùng quyền root để đọc `/etc/shadow`, file chứa hash mật khẩu. Có một lần xác thực thất bại là có chủ đích.
-- Vì thời điểm và số lần tôi thực hiện các lệnh trùng khớp với log nên không có dấu hiệu đáng ngờ.
+- Vì thời điểm và số lần thực hiện các lệnh trùng khớp với log nên không có dấu hiệu đáng ngờ.
 
 
 ## Điều chưa rõ
